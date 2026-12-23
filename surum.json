@@ -1,8 +1,8 @@
 {
-    "versionCode":  28,
-    "surum":  "1.19.5",
-    "notlar":  "x",
-    "apk":  "DurmazzFiyatKontrol.apk",
-    "zorunlu":  true,
-    "tarih":  "2026-12-23 10:43"
+  "versionCode": 28,
+  "surum": "1.19.5",
+  "notlar": "Daha hızlı ekran geçişleri: ürün sayfası anında açılır (ağır bölümler ardından yüklenir), arkadaki ekranlar boşuna çizilmez. Önceki: güncelleme sırasında takılma giderildi, arama 4-5 kat hızlı, akıcı liste.",
+  "apk": "DurmazzFiyatKontrol.apk",
+  "zorunlu": true,
+  "tarih": "2026-12-23 10:43"
 }
