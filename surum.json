@@ -1,8 +1,8 @@
 {
-    "versionCode":  33,
-    "surum":  "1.23.0",
-    "notlar":  "x",
-    "apk":  "DurmazzFiyatKontrol.apk",
-    "zorunlu":  true,
-    "tarih":  "2026-12-30 21:40"
+  "versionCode": 33,
+  "surum": "1.23.0",
+  "notlar": "Yeni: Konuş, sepet dolsun. Müşteri Türkçe, İngilizce veya Rusça ne istediğini ve bütçesini söyler; stoktaki ürünlerden hazır sepetler sebepleriyle çıkar. “Mouse beyaz olsun”, “20 dolar daha ucuz olsun” diyerek değiştirilir. Ekran müşteriye çevrilir, teklif tek dokunuşla panele gider. Bulunamayan istekler Kaçan satış raporuna yazılır. Güvenlik iyileştirmesi yapıldı.",
+  "apk": "DurmazzFiyatKontrol.apk",
+  "zorunlu": true,
+  "tarih": "2026-12-30 21:40"
 }
